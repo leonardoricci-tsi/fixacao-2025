@@ -5,13 +5,6 @@ public class Genero{
     private String nome;
 
 
-    public void setId(long id){
-        if (id < 1) {
-            throw ne IllegalArgumentException("Id inválido");
-        }
-        this.id = id;
-    }
-
     public void setId(long id) {
         this.id = id;
     }
